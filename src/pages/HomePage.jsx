@@ -14,7 +14,7 @@ const heroSlides = [
     ctaPage: 'listing',
     bgGradient: 'from-navy-950 via-navy-800 to-blue-900',
     accentColor: 'orange',
-    image: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=500&q=80',
     badge: '🔥 iPhone 16 from ₹79,999',
   },
   {
@@ -27,7 +27,7 @@ const heroSlides = [
     ctaParams: { category: 'laptops' },
     bgGradient: 'from-slate-900 via-blue-950 to-indigo-900',
     accentColor: 'blue',
-    image: 'https://images.unsplash.com/photo-1611186871525-9d9a8af6e5c7?w=500&q=80',
+    image: 'https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500&q=80',
     badge: '💻 MacBook Air from ₹1,14,900',
   },
   {
